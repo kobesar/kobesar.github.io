@@ -1,52 +1,84 @@
 ---
-layout: default
-title: 'Home'
+layout: null
 ---
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YGC2WC6QEG"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-YGC2WC6QEG');
-</script>
-
-<section class="hero">
-  <div class="hero-content">
-    <h1>Kobe Sarausad</h1>
-    <p class="subtitle">Sales Analytics &amp; GTM Engineering | DoorDash</p>
-    <p>
-      I'm on the Sales Analytics team at DoorDash, where I build models, data pipelines, and
-      automation that help sales teams focus on revenue. Before that, I spent more than three
-      years in Revenue Insights at the Seattle Mariners, working on demand forecasting,
-      ticket sales, and fan segmentation.
-    </p>
-    <p>
-      I came to data through an interest in baseball analytics and earned a BSc in
-      Statistics with a focus in Data Science from the University of Washington. I enjoy the
-      storytelling side of data, turning a messy dataset into something people can use, and
-      I like building practical solutions to problems that exist. Outside of work, I enjoy
-      running, golf, and exploring the Pacific Northwest.
-    </p>
-    <p>
-      I'm always open to new opportunities and challenges, so feel free to reach out!
-    </p>
-
-    <div class="social-links">
-      <a href="https://github.com/kobesar" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-github"></i> GitHub
-      </a>
-      <a href="https://twitter.com/kobesarausad" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-twitter"></i> Twitter
-      </a>
-      <a href="https://www.linkedin.com/in/kobesarausad" target="_blank" rel="noopener noreferrer">
-        <i class="fab fa-linkedin"></i> LinkedIn
-      </a>
-    </div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kobe Sarausad: sales analytics at DoorDash, formerly revenue insights at the Seattle Mariners. Statistics, University of Washington.">
+  <title>{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ site.path }}/css/sheet.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGC2WC6QEG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YGC2WC6QEG');
+  </script>
+</head>
+<body>
+<div class="sheet">
+  <div class="cells top">
+    <div><span class="lab">name</span><span class="name">KOBE SARAUSAD</span></div>
+    <div><span class="lab">now</span>Sales Analytics<br>DoorDash</div>
+    <div><span class="lab">based</span>Seattle, WA</div>
+    <div><span class="lab">contact</span><a href="{{ site.path }}/documents/resume.pdf">resume</a> · <a href="https://github.com/kobesar">github</a> · <a href="https://www.linkedin.com/in/kobesarausad">linkedin</a> · <a href="mailto:kobesarausad@gmail.com">email</a></div>
   </div>
 
-  <div class="hero-image">
-    <img src="images/profile-2026.jpeg" alt="Kobe Sarausad">
+  <div class="body">
+    <aside>
+      <span class="lab">notes</span>
+      <p>Sales analytics at DoorDash. Before that, three and a half years in revenue insights at the Seattle Mariners. Studied statistics at the University of Washington. I build models and tools for work, and smaller things for fun.</p>
+
+      <span class="lab">record</span>
+      <div class="rec">
+        <details>
+          <summary><span class="yr">2026–</span><span><span class="org">DoorDash</span><br><span class="role">Sales Analytics</span></span><span class="tog"></span></summary>
+          <p class="tldr"><b>tl;dr</b> Models and automation that point sales reps at the merchants most likely to sign.</p>
+        </details>
+        <details>
+          <summary><span class="yr">2022–26</span><span><span class="org">Seattle Mariners</span><br><span class="role">Revenue Insights</span></span><span class="tog"></span></summary>
+          <p class="tldr"><b>tl;dr</b> Forecast every game's ticket sales to plan promotions, and cut gate wait times by 15%.</p>
+        </details>
+        <details>
+          <summary><span class="yr">2022–23</span><span><span class="org">University of Washington</span><br><span class="role">Data Science Intern</span></span><span class="tog"></span></summary>
+          <p class="tldr"><b>tl;dr</b> Forecast student performance and turned the results into charts anyone could read.</p>
+        </details>
+        <details>
+          <summary><span class="yr">2019–23</span><span><span class="org">University of Washington</span><br><span class="role">BS Statistics</span></span><span class="tog"></span></summary>
+          <p class="tldr"><b>tl;dr</b> Came to stats through baseball analytics. Took the statistics core (regression and ANOVA, nonparametric methods, statistical computing) and the courses to put it to use (data structures, visualization, machine learning).</p>
+        </details>
+      </div>
+    </aside>
+
+    {% assign sorted = site.data.projects | sort: "date" | reverse %}
+    {% assign work = sorted | where: "group", "work" %}
+    {% assign fun = sorted | where: "group", "fun" %}
+    {% assign archive = sorted | where: "group", "archive" %}
+    <section class="projects">
+      <input type="radio" name="tab" id="tab-work" checked><input type="radio" name="tab" id="tab-fun"><input type="radio" name="tab" id="tab-arc">
+      <div class="tabs">
+        <label for="tab-work">work <span>{{ work.size }}</span></label>
+        <label for="tab-fun">for fun <span>{{ fun.size }}</span></label>
+        <label for="tab-arc">archive <span>{{ archive.size }}</span></label>
+      </div>
+      <div class="plates work">
+        {% for p in work %}{% include plate.html p=p n=forloop.index %}{% endfor %}
+      </div>
+      <div class="plates fun">
+        {% for p in fun %}{% include plate.html p=p n=forloop.index %}{% endfor %}
+      </div>
+      <ol class="arc">
+        {% for p in archive %}
+        <li><span class="d">{{ p.date | replace: "-", "." }}</span><span><a href="{% if p.external %}{{ p.url }}{% else %}{{ site.path }}/{{ p.url }}{% endif %}">{{ p.title }}</a><span class="ad">{{ p.description }}</span></span></li>
+        {% endfor %}
+      </ol>
+    </section>
   </div>
-</section>
+
+  <div class="foot-line"><span>kobesar.github.io</span><span>updated {{ site.time | date: "%b %Y" | downcase }}</span></div>
+</div>
+</body>
+</html>

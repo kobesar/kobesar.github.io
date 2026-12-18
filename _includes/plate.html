@@ -1,0 +1,7 @@
+<a class="plate" href="{% if include.p.external %}{{ include.p.url }}{% else %}{{ site.path }}/{{ include.p.url }}{% endif %}">
+  {% if include.p.thumb %}<span class="th"><img src="{{ site.path }}/{{ include.p.thumb }}" alt="" loading="lazy"></span>{% else %}<span class="th none"><span>no capture</span></span>{% endif %}
+  <span class="no">{% if include.n < 10 %}0{% endif %}{{ include.n }}</span>
+  <span class="t">{{ include.p.title }}</span>
+  <span class="desc">{{ include.p.description }}</span>
+  <span class="foot"><span>{{ include.p.date | replace: "-", "." }}</span><span>{{ include.p.tags | first }}</span></span>
+</a>

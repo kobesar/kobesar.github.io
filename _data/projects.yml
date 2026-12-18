@@ -1,10 +1,14 @@
+# group: work | fun | archive  (tab on the home page; archive is a plain list)
+# thumb: 640x400 jpg in images/thumbs/; omit for a "no capture" box
+
 - title: Interactive Boundary Map
   url: projects/mqp/index.html
   external: false
   date: 2022-05
   description: Major Qualifying Project featuring an interactive Google Maps visualization with KML boundary overlays and address search functionality.
   tags: [javascript, maps, viz]
-  category: featured
+  group: work
+  thumb: images/thumbs/interactive-boundary-map.jpg
 
 - title: SVD Analysis
   url: projects/project_svd.html
@@ -12,15 +16,8 @@
   date: 2021-06
   description: Applied SVD analysis to uncover the polarization of American politics by examining the 90th and 116th congress roll calls. Built with R.
   tags: [r, data-analysis, politics]
-  category: featured
-
-- title: NFL Betting 2020
-  url: https://klobby19.shinyapps.io/nflbetting2020/
-  external: true
-  date: 2020-12
-  description: An interactive web dashboard to visualize NFL betting data and trends using R Shiny.
-  tags: [r-shiny, dashboard, sports]
-  category: featured
+  group: work
+  thumb: images/thumbs/svd-analysis.jpg
 
 - title: NFL Picks
   url: https://klobby19.shinyapps.io/nflpicks/
@@ -28,15 +25,7 @@
   date: 2021-11
   description: A fun dashboard visualizing how well my friend and I are predicting NFL games, built with R Shiny.
   tags: [r-shiny, dashboard, sports]
-  category: featured
-
-- title: Music Vault
-  url: https://musicvault.herokuapp.com/
-  external: true
-  date: 2020-08
-  description: Search through my favorite music artists. Backend built with Node.js, frontend with JavaScript, HTML, and CSS.
-  tags: [javascript, web, nodejs]
-  category: featured
+  group: fun
 
 - title: Survey of American Homelessness
   url: https://observablehq.com/d/f90eaa1c774a1b62
@@ -44,7 +33,8 @@
   date: 2021-12
   description: Interactive article exploring the homeless problem in the United States with Vega-Lite visualizations.
   tags: [viz, data-analysis]
-  category: featured
+  group: work
+  thumb: images/thumbs/survey-of-american-homelessness.jpg
 
 - title: Wordle Score Tracker
   url: projects/wordle-bud/index.html
@@ -52,23 +42,8 @@
   date: 2025-12
   description: Track daily Wordle scores with friends — leaderboard rankings, daily results, tiebreaker logic, and score history. Built with vanilla JavaScript and localStorage.
   tags: [javascript, web]
-  category: mini
-
-- title: Debt Dashboard
-  url: https://kobesar.github.io/dashboards/dash1/index.html
-  external: true
-  date: 2022-03
-  description: Interactive dashboard utilizing JavaScript to fetch data from APIs and visualize it with Plotly.
-  tags: [javascript, dashboard, viz]
-  category: mini
-
-- title: Crypto Donations
-  url: https://kobesar.github.io/dashboards/dash3/index.html
-  external: true
-  date: 2022-04
-  description: Dashboard tracking cryptocurrency (ETH and BTC) donations made to the Kyiv Independent.
-  tags: [javascript, dashboard, viz]
-  category: mini
+  group: fun
+  thumb: images/thumbs/wordle-score-tracker.jpg
 
 - title: Emissions Dashboard
   url: https://klobby19.shinyapps.io/climate-change/
@@ -76,7 +51,7 @@
   date: 2021-05
   description: Interactive web dashboard to visualize greenhouse gas emission data and trends, built with R Shiny.
   tags: [r-shiny, dashboard, viz]
-  category: mini
+  group: archive
 
 - title: Hall of Fame?
   url: projects/baseball/hof/report2.html
@@ -84,7 +59,8 @@
   date: 2026-04
   description: A data-driven look at what makes a Hall of Famer — modeling induction odds for position players and pitchers.
   tags: [baseball, data-analysis, viz, sports]
-  category: featured
+  group: fun
+  thumb: images/thumbs/hall-of-fame.jpg
 
 - title: Swing Scout
   url: projects/swing-scout/index.html
@@ -92,7 +68,8 @@
   date: 2026-03
   description: AI golf swing analyzer — upload a photo and get structured coaching feedback powered by Claude's vision.
   tags: [ai, web, sports]
-  category: featured
+  group: fun
+  thumb: images/thumbs/swing-scout.jpg
 
 - title: Fiscal Indicators vs. Stock Market
   url: projects/stocks/index.html
@@ -100,7 +77,8 @@
   date: 2023-02
   description: Dashboard exploring how macro fiscal indicators move with the stock market.
   tags: [javascript, dashboard, viz, finance]
-  category: mini
+  group: work
+  thumb: images/thumbs/fiscal-indicators-vs-stock-market.jpg
 
 - title: Crime in Seattle — Datathon 2023
   url: projects/datathon/index.html
@@ -108,7 +86,8 @@
   date: 2023-03
   description: UW Datathon 2023 submission visualizing Seattle crime patterns with D3.
   tags: [javascript, viz, data-analysis]
-  category: mini
+  group: work
+  thumb: images/thumbs/crime-in-seattle-datathon-2023.jpg
 
 - title: Inducted Home Runs
   url: projects/baseball/inductedhrs/index.html
@@ -116,7 +95,7 @@
   date: 2023-02
   description: Visualizing home run careers of Hall of Fame inductees.
   tags: [baseball, viz, sports]
-  category: mini
+  group: archive
 
 - title: Ukraine Crypto Donations
   url: projects/cyrpto-ukraine/index.html
@@ -124,7 +103,8 @@
   date: 2023-02
   description: Tracks total BTC and ETH donations made to Ukrainian media outlets.
   tags: [javascript, viz, crypto]
-  category: mini
+  group: work
+  thumb: images/thumbs/ukraine-crypto-donations.jpg
 
 - title: eBay Force Layout
   url: projects/ebay-cam/index.html
@@ -132,7 +112,7 @@
   date: 2023-02
   description: D3 force-directed visualization of eBay camera listings.
   tags: [javascript, viz, d3]
-  category: mini
+  group: archive
 
 - title: Least Squares Regression
   url: projects/least-squares/lsr.html
@@ -140,7 +120,7 @@
   date: 2023-02
   description: Interactive explainer for least-squares linear regression.
   tags: [javascript, viz, stats]
-  category: mini
+  group: archive
 
 - title: AXDD Course Outcome Index
   url: projects/axdd-coi/index.html
@@ -148,15 +128,17 @@
   date: 2023-02
   description: D3 visualization built during my UW internship exploring the Course Outcome Index across courses.
   tags: [javascript, viz, d3]
-  category: mini
+  group: work
+  thumb: images/thumbs/axdd-course-outcome-index.jpg
 
 - title: Tutoring Visualizations
-  url: projects/tutor/index.html
+  url: projects/tutor/github/index.html
   external: false
   date: 2023-03
-  description: A collection of visualizations I put together while tutoring a student — walkthroughs of concepts with visuals.
+  description: A walkthrough of Git and GitHub basics I wrote while tutoring a student.
   tags: [viz, education]
-  category: mini
+  group: work
+  thumb: images/thumbs/tutoring-visualizations.jpg
 
 - title: Pro Bono Survival Analysis
   url: projects/datafest/unstructuredata.pdf
@@ -164,7 +146,8 @@
   date: 2023-04
   description: DataFest submission — survival analysis on pro bono legal cases.
   tags: [r, data-analysis, stats]
-  category: mini
+  group: work
+  thumb: images/thumbs/pro-bono-survival-analysis.jpg
 
 - title: 2020 Election — Bootstrap & Logistic Regression
   url: projects/stat403/index.html
@@ -172,7 +155,8 @@
   date: 2023-06
   description: STAT 403 project analyzing the 2020 election with bootstrap simulations and logistic regression to model state-level outcomes and key voter sentiment drivers.
   tags: [r, data-analysis, stats, politics]
-  category: featured
+  group: work
+  thumb: images/thumbs/2020-election-bootstrap-logistic-regression.jpg
 
 - title: The Listening Room
   url: projects/listening-room/index.html
@@ -180,4 +164,5 @@
   date: 2026-11
   description: A pixel-art room that plays back two years of YouTube Music listening (79,520 plays). Drag the timeline and the room changes with the music, with mood-colored lighting, Seattle seasons and weather in the window, a B&O hi-fi and two cats. Built with Python, scikit-learn and vanilla JavaScript on canvas.
   tags: [javascript, canvas, viz, music, data-analysis]
-  category: featured
+  group: fun
+  thumb: images/thumbs/the-listening-room.jpg
